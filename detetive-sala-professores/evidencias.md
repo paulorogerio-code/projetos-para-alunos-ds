@@ -1,0 +1,2 @@
+# 20 evidências
+1 vítima professor fictício A. 2 entrada 17:50. 3 mensagem prova vazada 17:55. 4 câmera corredor 18:00. 5 crachá B sala 18:10. 6 C biblioteca 18:10. 7 D corredor 18:15. 8 IP B rede 18:12. 9 arquivo prova alterado 18:13. 10 xícara café mesa. 11 janela fechada. 12 porta sem arrombamento. 13 chave reserva B. 14 álibi C confirmado. 15 D ouviu discussão. 16 relógio parou 18:14. 17 mensagem apagada recuperada. 18 impressão digital fictícia maçaneta. 19 motivo proteger vazamento prova. 20 conclusão exige cruzar SQL, logs, lógica, Python e IA.
